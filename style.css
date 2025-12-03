@@ -1,0 +1,23 @@
+body {
+  background-color: #f7e200; /* color amarillo tipo Simpson */
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.simpsons-container {
+  display: flex;              /* activa Flexbox */
+  justify-content: center;    /* centra horizontalmente */
+  align-items: flex-end;      /* alinea las imágenes por la base */
+  gap: 20px;                  /* separación entre personajes */
+  margin-top: 50px;
+}
+
+.simpsons-container img {
+  width: 150px;               /* tamaño de cada imagen */
+  transition: transform 0.3s; /* animación suave */
+}
+
+.simpsons-container img:hover {
+  transform: scale(1.1);      /* efecto al pasar el mouse */
+}
